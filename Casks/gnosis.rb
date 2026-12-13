@@ -1,6 +1,6 @@
 cask "gnosis" do
-  version "0.43.0"
-  sha256 "28383c2a23693f3ad622b26dc3b13eafb209eb11c328d7a0e47b05a864109156"
+  version "0.44.0"
+  sha256 "9dac99e38b6c9829f5b84d2a92160d9d6e75d80b9e72403d22e5085a026dac71"
 
   url "https://github.com/oddur/gnosis/releases/download/v#{version}/Gnosis-darwin-arm64-#{version}.zip"
   name "Gnosis"
